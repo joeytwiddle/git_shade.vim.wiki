@@ -1,1 +1,1 @@
-[[Screenshots]]
+Welcome to the git_shade.vim wiki!
